@@ -15,6 +15,15 @@ The dashboard evaluates how border closures, movement restrictions, and reopenin
 
 ---
 
+## Dashboard Overview
+
+<img width="1545" height="855" alt="image" src="https://github.com/user-attachments/assets/c19bce4b-fe9f-4b31-9293-1643b20a8180" />
+<img width="1532" height="857" alt="image" src="https://github.com/user-attachments/assets/fb505dbc-788e-481c-a69d-0a829ebfcd3a" />
+<img width="1542" height="852" alt="image" src="https://github.com/user-attachments/assets/5e750a44-af99-4213-8d24-e7447e309011" />
+<img width="1535" height="856" alt="image" src="https://github.com/user-attachments/assets/f0b5562b-2572-4a06-baac-295becd56ef9" />
+<img width="1536" height="848" alt="image" src="https://github.com/user-attachments/assets/c6f31c36-e013-4ee9-88ed-d3d37602e0ee" />
+
+
 ## Key Dataset Highlights (`2019–2023`)
 
 | Year | Tourist Arrivals | Tourist Expenditure (RM Mil) | Total Hotel Guests | Phase |
