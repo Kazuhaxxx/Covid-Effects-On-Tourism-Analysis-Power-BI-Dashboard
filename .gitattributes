@@ -1,0 +1,20 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Explicit text files
+*.md text
+*.txt text
+*.json text
+.gitignore text
+.gitattributes text
+
+# Binary files
+*.pbix binary
+*.pbit binary
+*.xlsx binary
+*.xlsm binary
+*.csv text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.svg text

@@ -1,0 +1,29 @@
+# Power BI & Excel temporary/lock files
+~$*.xlsx
+~$*.xlsm
+~$*.pbix
+*.tmp
+*.bak
+
+# Power BI Desktop local cache / exports
+*.pbit.lock
+SecurityBindings
+
+# Windows & macOS system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python scratch / virtual environments (if added later)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
